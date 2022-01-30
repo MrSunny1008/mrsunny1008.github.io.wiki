@@ -1,4 +1,4 @@
-# <img src="https://github.githubassets.com/favicons/favicon.png" style="width:20px;"> 欢迎访问网站维基 
+# ⋙欢迎访问网站维基 
 
 
 # I'm Mr Sunny.
@@ -14,7 +14,7 @@
 
 ## 网站信息
 ### 网站logo
-![image](https://mrsunny1008.github.io/assets/img/index/logo/logo.png)
+![Github中图片可能会无法正常加载，可访问https://mrsunny1008.github.io/assets/img/index/logo/logo.png查看](https://mrsunny1008.github.io/assets/img/index/logo/logo.png)
 ### MrSunny是谁？
 MrSunny是我，我就是MrSunny……
 <br>如果你不知道我是谁，那么你就应该不会看到这里……
